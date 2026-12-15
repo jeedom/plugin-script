@@ -14,8 +14,8 @@
 	"require": "4.4",
 	"hasDependency": true,
 	"category": "programming",
-	"changelog": "https://doc.jeedom.com/#language#/plugins/programming/script/changelog",
-	"documentation": "https://doc.jeedom.com/#language#/plugins/programming/script/",
+	"changelog": "https://doc.jeedom.com/plugins/programming/script/#language#/changelog",
+	"documentation": "https://doc.jeedom.com/plugins/programming/script/#language#/",
 	"language": [
 		"de_DE",
 		"en_US",
@@ -33,6 +33,6 @@
 		"mobile",
 		"v4"
 	],
-	"changelog_beta": "https://doc.jeedom.com/#language#/plugins/programming/script/beta/changelog",
-	"documentation_beta": "https://doc.jeedom.com/#language#/plugins/programming/script/beta"
+	"changelog_beta": "https://doc.jeedom.com/plugins/programming/script/beta/#language#/changelog",
+	"documentation_beta": "https://doc.jeedom.com/plugins/programming/script/beta/#language#/"
 }
