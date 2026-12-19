@@ -30,6 +30,20 @@ class script extends eqLogic {
 
 	/*     * ***********************Méthodes statiques*************************** */
 
+	public static function additionnalDependancyCheck() {
+		// Vérifier la version installée par Script, indépendamment des autres plugins.
+		$vendor = __DIR__ . '/../../vendor';
+		if (!is_file($vendor . '/autoload.php') || !is_file($vendor . '/composer/installed.php')) {
+			return ['state' => 'nok'];
+		}
+		$installed = require $vendor . '/composer/installed.php';
+		$version = $installed['versions']['electrolinux/phpquery']['version'] ?? '0';
+		if (version_compare($version, '0.9.7', '<') || !class_exists('phpQuery')) {
+			return ['state' => 'nok'];
+		}
+		return [];
+	}
+
 	public static function cronUpdate() {
 		/** @var script */
 		foreach (eqLogic::byType('script', true) as $eqLogic) {

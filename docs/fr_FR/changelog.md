@@ -4,6 +4,10 @@
 >
 >Pour rappel s'il n'y a pas d'information sur la mise à jour, c'est que celle-ci concerne uniquement de la mise à jour de documentation, de traduction ou de texte
 
+# 19/12/2026
+
+- Correction de la réinstallation des dépendances sur les anciennes installations de Script pour rétablir les commandes HTML.
+
 # 11/12/2026
 
 - Utilisation de `python3` pour les scripts Python sans shebang (corrige `python: not found` sous Debian 13)
