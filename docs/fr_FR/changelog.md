@@ -6,7 +6,7 @@
 
 # 19/12/2026
 
-- Correction de la réinstallation des dépendances sur les anciennes installations de Script pour rétablir les commandes HTML.
+- Correction de l’erreur `content-hash` lors de la réinstallation des dépendances de Script. Si vos commandes HTML ne fonctionnent plus, relancez les dépendances du plugin après la mise à jour, même si leur état est OK.
 
 # 11/12/2026
 

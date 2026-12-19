@@ -1,5 +1,5 @@
 {
   "composer": {
-    "plugins/script": { "reinstall": true }
+    "plugins/script"  : {}
   }
 }
